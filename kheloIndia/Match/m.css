@@ -1,0 +1,212 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+}
+
+.container {
+  width: 950px;
+  margin: auto;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Sticky Header */
+.header {
+  position: sticky;
+  top: 0;
+  background: white;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+  z-index: 10;
+}
+
+.header h2 {
+  margin: 5px;
+}
+
+.header p {
+    margin-top: 4px;
+  margin: 5px 0 10px;
+  color: gray;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  margin-bottom: 20px;
+}
+
+.steps span {
+  font-size: 16px;
+  color:black;
+}
+
+.steps .active {
+  color: green;
+  font-weight: bold;
+}
+
+/* Form Area */
+.form {
+  padding: 20px;
+}
+
+.form-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  margin-top: 25px;
+}
+
+.form-group input,
+.form-group select {
+  flex: 1;
+  padding: 8px;
+}
+
+.table-box {
+  border: 1px solid #e2e2e2;
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #f5f7fa;
+  text-align: left;
+  padding: 10px;
+  font-size: 13px;
+}
+
+td {
+  padding: 10px;
+  font-size: 14px;
+  border-top: 1px solid #e2e2e2;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.discard {
+  padding: 10px 20px;
+            border: 2px solid #1a73e8;
+            background: transparent;
+            color: #1a73e8;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 3px;
+}
+
+.discard:hover {
+            background: #e3f0ff;
+        }
+.create {
+  padding: 10px 20px;
+            border: none;
+            background: #1a73e8;
+            color: #ffffff;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 3px;
+}
+
+.create:hover {
+            background: #0f5fd1;
+        }
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Roles container */
+.roles-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* Single role row */
+.role-row {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  gap: 12px;
+}
+
+/* Inputs & select */
+.role-row input,
+.role-row select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* + Add more roles link */
+.add-role {
+  display: inline-block;
+  margin-top: 12px;
+  color: #0b5ed7;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.add-role:hover {
+  text-decoration: underline;
+
+}
+
+.next {
+  padding: 10px 20px;
+            border: none;
+            background: #1a73e8;
+            color: #ffffff;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 3px;
+}
+
+.back {
+  padding: 10px 20px;
+            border: 2px solid #1a73e8;
+            background: transparent;
+            color: #1a73e8;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 3px;
+}
+.back:hover {
+            background: #e3f0ff;
+        }
+
+.next:hover {
+            background: #0f5fd1;
+        }

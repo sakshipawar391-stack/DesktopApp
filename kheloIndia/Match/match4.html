@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Match - Step 4</title>
+  <link rel="stylesheet" href="m.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <h2>Create Match</h2>
+    <p>Set up a new Kho Kho match</p>
+
+    <div class="steps">
+      <span>1. Match Details</span>
+      <span>2. Select Team</span>
+      <span>3. Create Official</span>
+      <span class="active">4. Assign Officials</span>
+    </div>
+  </div>
+
+  <div class="form">
+
+  <!-- Dynamic Roles Section -->
+
+  <div class="roles-container">
+    <div class="role-row">
+      <input type="text" placeholder="Role">
+      <input type="text" placeholder="Official Name">
+      <select>
+        <option>Select</option>
+        <option>Umpire</option>
+        <option>Referee</option>
+        <option>Scorer</option>
+      </select>
+    </div>
+  </div>
+
+  <span class="add-role">+ Add More Roles</span>
+
+  <!-- Buttons  -->
+  <div class="buttons">
+    <a href="match3.html"><button class="back">Back</button></a>
+    <button class="next" onclick="alert('Match Created!')">Create Match</button>
+  </div>
+
+</div>
+</div>
+
+<script src="../renderer.js"></script>
+</body>
+</html>

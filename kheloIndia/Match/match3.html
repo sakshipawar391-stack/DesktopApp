@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Match - Step 3</title>
+  <link rel="stylesheet" href="m.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <h2>Create Match</h2>
+    <p>Set up a new Kho Kho match</p>
+
+    <div class="steps">
+      <span>1. Match Details</span>
+      <span>2. Select Team</span>
+      <span class="active">3. Create Official</span>
+      <span>4. Assign Officials</span>
+    </div>
+  </div>
+
+  <div class="form">
+    <div class="form-group">
+      <input type="text" placeholder="First Name">
+      <input type="text" placeholder="Last Name">
+    </div>
+
+    <div class="form-group">
+      <input type="email" placeholder="Email">
+      <input type="text" placeholder="Mobile Number">
+      <select>
+        <option>Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <select>
+        <option>State</option>
+        <option>Maharashtra</option>
+      </select>
+
+      <select>
+        <option>City</option>
+        <option>Pune</option>
+        <option>Mumbai</option>
+      </select>
+    </div>
+
+     <div class="actions">
+      <span class="discard">Discard</span>
+      <button type="button" class="create">Create</button>
+    </div>
+
+     <!-- Table -->
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Email</th>
+            <th>Mobile Number</th>
+            <th>State</th>
+            <th>City</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr>
+            <td>Sandeep Patil</td>
+            <td>M</td>
+            <td>hbaker@aol.com</td>
+            <td>9936813673</td>
+            <td>Maharashtra</td>
+            <td>Pune</td>
+          </tr>
+          <tr>
+            <td>Ajay Kulkarni</td>
+            <td>F</td>
+            <td>uanderson@outlook.com</td>
+            <td>9714221750</td>
+            <td>Maharashtra</td>
+            <td>Mumbai</td>
+          </tr>
+          <tr>
+            <td>Ramesh Gaitonde</td>
+            <td>M</td>
+            <td>mlewis@outlook.com</td>
+            <td>6316454984</td>
+            <td>Maharashtra</td>
+            <td>Sangli</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Footer Buttons -->
+  <div class="footer">
+    <a href="match2.html"><button class="back">Back</button></a>
+    <a href="match4.html"><button class="next">Next</button></a>
+  </div>
+
+  </div>
+
+</div>
+<script src="../renderer.js"> </script>
+</body>
+</html>
